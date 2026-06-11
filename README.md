@@ -157,7 +157,7 @@ This repo is the raw code only. The guides explain everything.
 
 ### v2.0.0 — The Agent Harness Operating System (Jun 2026)
 
-Stable graduation of the 2.0 line: 261 skills, the control-pane substrate (session adapters + MCP inventory), the worktree-lifecycle service, the `orch-*` orchestrator family, and the launch of the [ECC Discord community](https://discord.gg/36yGMHGFbR). Full notes: [docs/releases/2.0.0/release-notes.md](docs/releases/2.0.0/release-notes.md).
+Stable graduation of the 2.0 line: 265 skills, the control-pane substrate (session adapters + MCP inventory), the worktree-lifecycle service, the `orch-*` orchestrator family, and the launch of the [ECC Discord community](https://discord.gg/36yGMHGFbR). Full notes: [docs/releases/2.0.0/release-notes.md](docs/releases/2.0.0/release-notes.md).
 
 ### v2.0.0-rc.1 — Surface Refresh, Operator Workflows, and ECC 2.0 Alpha (Apr 2026)
 
@@ -433,7 +433,7 @@ If you stacked methods, clean up in this order:
 /plugin list ecc@ecc
 ```
 
-**That's it!** You now have access to 64 agents, 261 skills, and 84 legacy command shims.
+**That's it!** You now have access to 64 agents, 265 skills, and 84 legacy command shims.
 
 ### Dashboard GUI
 
@@ -1506,7 +1506,7 @@ The configuration is automatically detected from `.opencode/opencode.json`.
 |---------|---------------------|----------|--------|
 | Agents | PASS: 64 agents     | PASS: 12 agents | **Claude Code leads** |
 | Commands | PASS: 84 commands   | PASS: 35 commands | **Claude Code leads** |
-| Skills | PASS: 261 skills    | PASS: 37 skills | **Claude Code leads** |
+| Skills | PASS: 265 skills    | PASS: 37 skills | **Claude Code leads** |
 | Hooks | PASS: 8 event types | PASS: 11 events | **OpenCode has more!** |
 | Rules | PASS: 29 rules      | PASS: 13 instructions | **Claude Code leads** |
 | MCP Servers | PASS: 14 servers    | PASS: Full | **Full parity** |
@@ -1667,7 +1667,7 @@ ECC is the **first plugin to maximize every major AI coding tool**. Here's how e
 |---------|-----------------------|------------|-----------|----------|----------------|
 | **Agents** | 64                    | Shared (AGENTS.md) | Shared (AGENTS.md) | 12 | N/A |
 | **Commands** | 84                    | Shared | Instruction-based | 35 | 5 prompts |
-| **Skills** | 261                   | Shared | 10 (native format) | 37 | Via instructions |
+| **Skills** | 265                   | Shared | 10 (native format) | 37 | Via instructions |
 | **Hook Events** | 8 types               | 15 types | None yet | 11 types | None |
 | **Hook Scripts** | 20+ scripts           | 16 scripts (DRY adapter) | N/A | Plugin hooks | N/A |
 | **Rules** | 34 (common + lang)    | 34 (YAML frontmatter) | Instruction-based | 13 instructions | 1 always-on file |
